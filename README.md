@@ -11,4 +11,4 @@ Hice la kata tres veces en días distintos: la primera en `master` (30/09), la
 segunda en `develop-2` (12/10) y la tercera en `develop-3` (13/10), que es la
 versión final.
 
-Vídeo explicativo: [enlace al vídeo]
+Vídeo explicativo: https://youtu.be/VGripOmyaKg
